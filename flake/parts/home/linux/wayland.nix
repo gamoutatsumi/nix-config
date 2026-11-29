@@ -27,6 +27,23 @@ in
       settings = {
         bar = {
           scale = 0.75;
+          layout = [
+            {
+              monitor = "*";
+              left = [ "niri-workspaces" ];
+              right = [
+                "battery"
+                "separator"
+                "microphone"
+                "volume"
+                "separator"
+                "systray"
+                "separator"
+                "clock"
+                "dashboard"
+              ];
+            }
+          ];
         };
         modules = {
           clock = {
