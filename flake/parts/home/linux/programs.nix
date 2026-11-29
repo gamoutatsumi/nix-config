@@ -153,7 +153,7 @@ in
         package = upkgs.rofi;
         settings = {
           font = "IBM Plex Sans JP 14";
-          location = "center";
+          location = 0;
           modi = "drun,power-menu:${powermenu}";
           kb-cancel = "Escape";
           kb-mode-previous = "Shift+Tab";
