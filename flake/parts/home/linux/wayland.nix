@@ -31,6 +31,7 @@ in
             {
               monitor = "*";
               left = [ "niri-workspaces" ];
+              center = [ ];
               right = [
                 "battery"
                 "separator"
@@ -40,6 +41,8 @@ in
                 "systray"
                 "separator"
                 "clock"
+                "separator"
+                "notifications"
                 "dashboard"
               ];
             }
