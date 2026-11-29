@@ -164,7 +164,9 @@
     kmscon = {
       enable = true;
       hwRender = true;
-      font-name = "Source Code Pro";
+      config = {
+        font-name = "Source Code Pro";
+      };
     };
     libinput = {
       enable = true;
