@@ -151,10 +151,9 @@ in
       {
         enable = true;
         package = upkgs.rofi;
-        font = "IBM Plex Sans JP 14";
-        location = "center";
-        theme = "Arc-Dark";
-        extraConfig = {
+        settings = {
+          font = "IBM Plex Sans JP 14";
+          location = "center";
           modi = "drun,power-menu:${powermenu}";
           kb-cancel = "Escape";
           kb-mode-previous = "Shift+Tab";
@@ -164,6 +163,7 @@ in
           sidebar-mode = true;
           icon-theme = config.gtk.iconTheme.name;
         };
+        theme = "Arc-Dark";
       };
     zsh = {
       shellAliases = {
