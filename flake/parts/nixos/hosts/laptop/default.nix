@@ -245,7 +245,7 @@ in
   };
   swapDevices = [ { device = "/.swapvol/swapfile"; } ];
   system = {
-    stateVersion = "26.05";
+    stateVersion = "26.11";
   };
   users = {
     mutableUsers = false;
