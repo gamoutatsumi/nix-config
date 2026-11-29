@@ -24,11 +24,8 @@ in
     };
   };
   programs = {
-    hyprpanel = {
+    wayle = {
       enable = true;
-      systemd = {
-        enable = true;
-      };
     };
     waybar = {
       enable = false;
