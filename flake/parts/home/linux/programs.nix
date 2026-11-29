@@ -141,7 +141,7 @@ in
     };
     rbw = {
       settings = {
-        pinentry = pkgs.pinentry-gtk2;
+        pinentry = pkgs.pinentry-gnome3;
       };
     };
     rofi =

@@ -25,7 +25,7 @@
     };
     gpg-agent = {
       pinentry = {
-        package = pkgs.pinentry-gtk2;
+        package = pkgs.pinentry-gnome3;
       };
     };
     kanshi = {
