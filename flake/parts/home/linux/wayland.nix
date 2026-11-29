@@ -24,6 +24,16 @@ in
     };
     wayle = {
       enable = true;
+      settings = {
+        bar = {
+          scale = 0.75;
+        };
+        modules = {
+          clock = {
+            format = "%m/%d (%a) %H:%M";
+          };
+        };
+      };
     };
   };
   programs = {
