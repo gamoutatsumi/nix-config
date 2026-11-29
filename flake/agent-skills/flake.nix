@@ -18,7 +18,7 @@
       flake = false;
     };
     nixpkgs = {
-      url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+      url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     };
     # keep-sorted end
   };
