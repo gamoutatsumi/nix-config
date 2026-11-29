@@ -22,11 +22,11 @@ in
         ];
       };
     };
-  };
-  programs = {
     wayle = {
       enable = true;
     };
+  };
+  programs = {
     waybar = {
       enable = false;
       systemd = {
