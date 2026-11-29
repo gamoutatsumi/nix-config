@@ -27,6 +27,16 @@
     };
   };
   fonts = {
+    packages = with pkgs; [
+      noto-fonts
+      noto-fonts-emoji
+      plemoljp
+      plemoljp-nf
+      noto-fonts-cjk-sans
+      noto-fonts-cjk-serif
+      ibm-plex
+      source-code-pro
+    ];
     fontDir = {
       enable = true;
     };
@@ -154,12 +164,7 @@
     kmscon = {
       enable = true;
       hwRender = true;
-      fonts = [
-        {
-          name = "Source Code Pro";
-          package = pkgs.source-code-pro;
-        }
-      ];
+      font-name = "Source Code Pro";
     };
     libinput = {
       enable = true;
