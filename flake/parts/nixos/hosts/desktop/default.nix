@@ -175,13 +175,17 @@ in
     # keep-sorted start block=yes
     avahi = {
       enable = true;
-      allowInterfaces = [ "enp7s0" ];
-      denyInterfaces = [
-        "enp0s20f0u8u4"
-        "enp5s0"
-        "vlan10@enp7s0"
-        "tailscale0"
-      ];
+      settings = {
+        server = {
+          allow-interfaces = [ "enp7s0" ];
+          deny-interfaces = [
+            "enp0s20f0u8u4"
+            "enp5s0"
+            "vlan10@enp7s0"
+            "tailscale0"
+          ];
+        };
+      };
     };
     blueman = {
       enable = true;

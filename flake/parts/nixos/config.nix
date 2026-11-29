@@ -78,44 +78,6 @@
       enable = true;
       package = pkgs.niri;
     };
-    regreet = {
-      enable = true;
-      iconTheme = {
-        package = pkgs.tela-icon-theme;
-        name = "Tela-blue-dark";
-      };
-      theme = {
-        package = pkgs.orchis-theme;
-        name = "Orchis-Dark";
-      };
-      font = {
-        package = pkgs.plemoljp;
-        name = "PlemolJP Regular";
-      };
-      cursorTheme = {
-        name = "macOS";
-        package = pkgs.apple-cursor;
-      };
-      settings = {
-        GTK = {
-          application_prefer_dark_theme = true;
-        };
-        background = {
-          path = pkgs.nixos-artwork.wallpapers.nineish-catppuccin-macchiato-alt.src;
-          fit = "Cover";
-        };
-        commands = {
-          reboot = [
-            "systemctl"
-            "reboot"
-          ];
-          poweroff = [
-            "systemctl"
-            "poweroff"
-          ];
-        };
-      };
-    };
     # keep-sorted end
   };
   security = {
@@ -143,13 +105,53 @@
       nssmdns4 = true;
       openFirewall = true;
     };
+    displayManager = {
+      regreet = {
+        enable = true;
+        iconTheme = {
+          package = pkgs.tela-icon-theme;
+          name = "Tela-blue-dark";
+        };
+        theme = {
+          package = pkgs.orchis-theme;
+          name = "Orchis-Dark";
+        };
+        font = {
+          package = pkgs.plemoljp;
+          name = "PlemolJP Regular";
+        };
+        cursorTheme = {
+          name = "macOS";
+          package = pkgs.apple-cursor;
+        };
+        settings = {
+          GTK = {
+            application_prefer_dark_theme = true;
+          };
+          background = {
+            path = pkgs.nixos-artwork.wallpapers.nineish-catppuccin-macchiato-alt.src;
+            fit = "Cover";
+          };
+          commands = {
+            reboot = [
+              "systemctl"
+              "reboot"
+            ];
+            poweroff = [
+              "systemctl"
+              "poweroff"
+            ];
+          };
+        };
+      };
+    };
     greetd =
       let
         minimumConfig = pkgs.writeText "minimum-config.kdl" ''
           hotkey-overlay {
             skip-at-startup
           }
-          spawn-at-startup "sh" "-c" "${lib.getExe config.programs.regreet.package}; niri msg action quit --skip-confirmation"
+          spawn-at-startup "sh" "-c" "${lib.getExe config.services.displayManager.regreet.package}; niri msg action quit --skip-confirmation"
         '';
       in
       {
@@ -163,9 +165,9 @@
       };
     kmscon = {
       enable = true;
-      hwRender = true;
       config = {
         font-name = "Source Code Pro";
+        hwaccel = true;
       };
     };
     libinput = {

@@ -65,6 +65,7 @@ name=p11-kit-proxy\n";
       };
     };
     pointerCursor = {
+      enable = true;
       name = "macOS";
       size = 22;
       gtk = {
