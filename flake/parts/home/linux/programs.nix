@@ -16,7 +16,7 @@ in
       [
         # keep-sorted start
         chntpw
-        gcr
+        gcr_4
         kdePackages.kcachegrind
         ledger-live-desktop
         lssecret
