@@ -62,7 +62,6 @@ in
         binutils
         cacert
         coreutils-full
-        deno
         file
         findutils
         gawk
@@ -106,6 +105,7 @@ in
         })
         # keep-sorted start
         curlFull
+        deno
         docker-credential-helpers
         docker-slim
         doggo
