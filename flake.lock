@@ -159,20 +159,21 @@
     "arto": {
       "inputs": {
         "crane": "crane_3",
+        "nix-github-release": "nix-github-release_2",
         "nixpkgs": "nixpkgs",
         "rust-overlay": "rust-overlay_3"
       },
       "locked": {
-        "lastModified": 1792205566,
-        "narHash": "sha256-yfrgB+S4DMEMUMaJohFgnBOqkjHwn+d+gLSuIXHKHR0=",
+        "lastModified": 1795950692,
+        "narHash": "sha256-goPJX31x4EVVHpg83BdUCizHthHf06Oemf266gVZsAA=",
         "owner": "arto-app",
         "repo": "Arto",
-        "rev": "87ac3ffa5596a134abd0fb25d8f1eacb77d25aeb",
+        "rev": "9f873a1bc61aa021dec07829e4392ef9483d91a3",
         "type": "github"
       },
       "original": {
         "owner": "arto-app",
-        "ref": "v0.42.0",
+        "ref": "v0.47.3",
         "repo": "Arto",
         "type": "github"
       }
@@ -285,11 +286,11 @@
     },
     "crane_3": {
       "locked": {
-        "lastModified": 1791754810,
-        "narHash": "sha256-cN0Mgk+sQtCJcGWs9H4M0CnLRAuC4I8aCwiBTcBJs6E=",
+        "lastModified": 1794962885,
+        "narHash": "sha256-zrweT2tXbcWiJMACOhOr2eYFJKVa6g59ouRaZ3BS5Do=",
         "owner": "ipetkov",
         "repo": "crane",
-        "rev": "bd63bf1d0a0f6dcacd7549c714a671ee63b0db6a",
+        "rev": "95e62def851e9d650f0eab63cb4f59a3306e20bd",
         "type": "github"
       },
       "original": {
@@ -953,6 +954,28 @@
         "type": "github"
       }
     },
+    "nix-github-release_2": {
+      "inputs": {
+        "nixpkgs": [
+          "arto",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792229108,
+        "narHash": "sha256-b/qstrahkUL3srof00dgB1fyzhI47Mx2KjowkV2/TmE=",
+        "owner": "lambdalisue",
+        "repo": "nix-github-release",
+        "rev": "e844b6e7523cf03de4f9ce50d5f70837b4ebd57f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lambdalisue",
+        "ref": "v0.1.0",
+        "repo": "nix-github-release",
+        "type": "github"
+      }
+    },
     "nix-index-database": {
       "inputs": {
         "nixpkgs": [
@@ -995,11 +1018,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1791966044,
-        "narHash": "sha256-t1hT8UW97rFCWCJO7/pClvu0AhLN5V3uir2M0ic4w/Q=",
+        "lastModified": 1795249095,
+        "narHash": "sha256-8JDgyVvWUZg5m9hNlL8Ge9aT647ng3Ukc8NPMiKNTPQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "319e4cebef10cbb636c6ea392137b52ad105336a",
+        "rev": "93a9ed0a866099a230ed5146a5bb7d16fd5c9b14",
         "type": "github"
       },
       "original": {
@@ -1260,10 +1283,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1792048409,
-        "narHash": "sha256-ZcwtnGWuY65NQ75W1LZ99gIaFBgC0Sm+TCs1ZEabw0U=",
+        "lastModified": 1795429968,
+        "narHash": "sha256-MJVmTxxAm87tT7yxH5BU8EnKGza32SQ2pqYsHWpJ1H4=",
         "ref": "refs/heads/master",
-        "rev": "e9d12b9d8266ed9afdc5add5537ec8b5f789645c",
+        "rev": "ea2084066e0f3fed86a76a2654658ed2eb998046",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay"

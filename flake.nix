@@ -69,7 +69,7 @@
       };
     };
     arto = {
-      url = "github:arto-app/Arto/v0.42.0";
+      url = "github:arto-app/Arto/v0.47.3";
     };
     brew-api = {
       url = "github:BatteredBunny/brew-api";
