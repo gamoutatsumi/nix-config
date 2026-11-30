@@ -30,7 +30,7 @@
         sketchybar = lib.getExe config.programs.sketchybar.package;
       in
       {
-        enable = true;
+        enable = false;
         launchd = {
           enable = true;
         };
@@ -132,6 +132,10 @@
     };
     ghostty = {
       package = upkgs.ghostty-bin;
+    };
+    omniwm = {
+      enable = true;
+      settings = ./omniwm/settings.toml;
     };
     rbw = {
       settings = {

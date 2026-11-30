@@ -36,6 +36,11 @@
         AppleIconAppearanceTheme = "RegularAutomatic";
         "com.apple.keyboard.fnState" = true;
       };
+      CustomSystemPreferences = {
+        NSGlobalDomain = {
+          AppleMenuBarVisibleInFullscreen = true;
+        };
+      };
       finder = {
         AppleShowAllExtensions = true;
         AppleShowAllFiles = true;
