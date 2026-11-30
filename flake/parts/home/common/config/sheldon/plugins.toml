@@ -64,19 +64,19 @@ hooks.post = '''
 bindkey '^[t' tms
 '''
 
-# [plugins.zeno]
-# github = "yuki-yano/zeno.zsh"
-# hooks.post = '''
-# if [[ -n "${ZENO_LOADED}" ]]; then
-#   bindkey ' '    zeno-auto-snippet
-#   bindkey '^m'   zeno-auto-snippet-and-accept-line
-#   bindkey '^x^s' zeno-insert-snippet
-#   bindkey '^i'   zeno-completion
-#   bindkey '^r'   zeno-history-selection
-#   bindkey '^x^f' zeno-ghq-cd
-#   ZSH_AUTOSUGGEST_CLEAR_WIDGETS+="zeno-auto-snippet-and-accept-line"
-# fi
-# '''
+[plugins.zeno]
+github = "yuki-yano/zeno.zsh"
+hooks.post = '''
+if [[ -n "${ZENO_LOADED}" ]]; then
+  bindkey ' '    zeno-auto-snippet
+  bindkey '^m'   zeno-auto-snippet-and-accept-line
+  bindkey '^x^s' zeno-insert-snippet
+  bindkey '^i'   zeno-completion
+  bindkey '^r'   zeno-history-selection
+  bindkey '^x^f' zeno-ghq-cd
+  ZSH_AUTOSUGGEST_CLEAR_WIDGETS+="zeno-auto-snippet-and-accept-line"
+fi
+'''
 
 [templates]
 defer = '''
