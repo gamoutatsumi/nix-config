@@ -74,7 +74,6 @@ in
         killall
         moreutils
         nix-diff
-        nix-output-monitor
         nix-search-cli
         nix-tree
         noto-fonts-cjk-sans
@@ -118,6 +117,7 @@ in
         kubie
         magika
         ov
+        rom
         s3cmd
         stern
         vim
