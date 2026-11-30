@@ -50,7 +50,6 @@ in
       };
       initContent = ''
         ${builtins.readFile ./.zshrc}
-        ${lib.getExe pkgs.any-nix-shell} zsh --info-right | source /dev/stdin
         export FPATH
       '';
       sessionVariables = {
