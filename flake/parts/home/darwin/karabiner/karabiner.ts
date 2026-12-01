@@ -13,6 +13,14 @@ k.writeToProfile(
       ]),
 
     k
+      .rule("Left Control -> Hyper")
+      .manipulators([
+        k
+          .map({ key_code: "left_control", modifiers: { optional: ["any"] } })
+          .to("left_shift", ["left_command", "left_option", "left_control"]),
+      ]),
+
+    k
       .rule("Tap Space to Space or Left Shift", devices.isAppleInternalKeyboard)
       .manipulators([
         k.withMapper<"spacebar">(["spacebar"] as const)((spacebar) =>
