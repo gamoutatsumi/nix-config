@@ -928,23 +928,23 @@ binding = "Unassigned"
 id = "cycleWindowSecondarySpanBackward"
 
 [[hotkeys]]
-binding = "Option+Shift+F"
+binding = "Hyper+F"
 id = "toggleContainerFullPrimarySpan"
 
 [[hotkeys]]
-binding = "Control+Option+F"
+binding = "Hyper+Control+F"
 id = "expandContainerToAvailablePrimarySpan"
 
 [[hotkeys]]
-binding = "Control+Option+R"
+binding = "Hyper+Control+R"
 id = "resetWindowSecondarySpan"
 
 [[hotkeys]]
-binding = "Option+Minus"
+binding = "Hyper+Minus"
 id = "resizeContainerPrimarySpan.shrink"
 
 [[hotkeys]]
-binding = "Option+Equal"
+binding = "Hyper+Equal"
 id = "resizeContainerPrimarySpan.grow"
 
 [[hotkeys]]
@@ -956,15 +956,15 @@ binding = "Unassigned"
 id = "resizeWindowPrimarySpan.grow"
 
 [[hotkeys]]
-binding = "Option+Shift+Minus"
+binding = "Hyper+Shift+Minus"
 id = "resizeWindowSecondarySpan.shrink"
 
 [[hotkeys]]
-binding = "Option+Shift+Equal"
+binding = "Hyper+Shift+Equal"
 id = "resizeWindowSecondarySpan.grow"
 
 [[hotkeys]]
-binding = "Option+Shift+B"
+binding = "Hyper+Shift+B"
 id = "balanceSizes"
 
 [[hotkeys]]
@@ -1140,7 +1140,7 @@ binding = "Unassigned"
 id = "toggleHiddenBarPanel"
 
 [[hotkeys]]
-binding = "Option+Grave"
+binding = "Hyper+Grave"
 id = "toggleQuakeTerminal"
 
 [[hotkeys]]
@@ -1148,7 +1148,7 @@ binding = "Unassigned"
 id = "toggleWorkspaceLayout"
 
 [[hotkeys]]
-binding = "Option+Shift+O"
+binding = "Hyper+Shift+O"
 id = "toggleOverview"
 
 [[hotkeys]]
