@@ -182,7 +182,7 @@
       };
     };
     nix-darwin = {
-      url = "github:nix-darwin/nix-darwin/master";
+      url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
       inputs = {
         nixpkgs = {
           follows = "nixpkgs";
