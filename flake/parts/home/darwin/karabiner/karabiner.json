@@ -34,7 +34,7 @@
             ]
           },
           {
-            "description": "Left Control -> Hyper",
+            "description": "Left Control -> F13",
             "manipulators": [
               {
                 "type": "basic",
@@ -48,12 +48,7 @@
                 },
                 "to": [
                   {
-                    "key_code": "left_shift",
-                    "modifiers": [
-                      "left_command",
-                      "left_option",
-                      "left_control"
-                    ]
+                    "key_code": "f13"
                   }
                 ]
               }

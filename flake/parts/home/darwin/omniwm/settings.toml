@@ -58,7 +58,7 @@ hotkeysEnabled = true
 hyperKeyModifiers = "Control+Option+Shift+Command"
 ipcEnabled = false
 preventSleepEnabled = false
-systemHyperTrigger = "Right Option"
+systemHyperTrigger = "None"
 updateChecksEnabled = false
 workspaceAutoBackAndForth = false
 
@@ -556,19 +556,19 @@ binding = "Unassigned"
 id = "switchWorkspace.previous"
 
 [[hotkeys]]
-binding = "Option+Shift+H"
+binding = "F13+H"
 id = "focus.left"
 
 [[hotkeys]]
-binding = "Option+Shift+J"
+binding = "F13+J"
 id = "focus.down"
 
 [[hotkeys]]
-binding = "Option+Shift+K"
+binding = "F13+K"
 id = "focus.up"
 
 [[hotkeys]]
-binding = "Option+Shift+L"
+binding = "F13+L"
 id = "focus.right"
 
 [[hotkeys]]
@@ -668,19 +668,19 @@ binding = "Unassigned"
 id = "moveColumnToWorkspace.8"
 
 [[hotkeys]]
-binding = "Option+Control+H"
+binding = "F13+Control+H"
 id = "move.left"
 
 [[hotkeys]]
-binding = "Option+Control+J"
+binding = "F13+Control+J"
 id = "move.down"
 
 [[hotkeys]]
-binding = "Option+Control+K"
+binding = "F13+Control+K"
 id = "move.up"
 
 [[hotkeys]]
-binding = "Option+Control+L"
+binding = "F13+Control+L"
 id = "move.right"
 
 [[hotkeys]]
@@ -736,19 +736,19 @@ binding = "Unassigned"
 id = "moveWorkspaceToMonitor.down"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "F13+Shift+Control+H"
 id = "moveWindowToMonitor.left"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "F13+Shift+Control+L"
 id = "moveWindowToMonitor.right"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "F13+Shift+Control+K"
 id = "moveWindowToMonitor.up"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "F13+Shift+Control+J"
 id = "moveWindowToMonitor.down"
 
 [[hotkeys]]

@@ -13,11 +13,11 @@ k.writeToProfile(
       ]),
 
     k
-      .rule("Left Control -> Hyper")
+      .rule("Left Control -> F13")
       .manipulators([
         k
           .map({ key_code: "left_control", modifiers: { optional: ["any"] } })
-          .to("left_shift", ["left_command", "left_option", "left_control"]),
+          .to("f13"),
       ]),
 
     k
