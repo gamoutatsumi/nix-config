@@ -380,7 +380,7 @@ in
       enable = true;
       sensibleOnTop = false;
       prefix = "C-s";
-      terminal = "alacritty";
+      terminal = "tmux-256color";
       extraConfig = lib.strings.concatLines [
         (builtins.readFile ../config/tmux/tmux.conf)
         (builtins.readFile ../config/tmux/tmuxline-nightfly.conf)
