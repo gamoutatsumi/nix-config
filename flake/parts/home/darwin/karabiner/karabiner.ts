@@ -5,7 +5,7 @@ k.writeToProfile(
   { name: "Default profile", karabinerJsonPath: "./karabiner.json" },
   [
     k
-      .rule("Caps Lock -> Left Control")
+      .rule("Caps Lock -> Left Control", devices.isAppleInternalKeyboard)
       .manipulators([
         k
           .map({ key_code: "caps_lock", modifiers: { optional: ["any"] } })
@@ -13,7 +13,7 @@ k.writeToProfile(
       ]),
 
     k
-      .rule("Left Control -> F13")
+      .rule("Left Control -> F13", devices.isAppleInternalKeyboard)
       .manipulators([
         k
           .map({ key_code: "left_control", modifiers: { optional: ["any"] } })

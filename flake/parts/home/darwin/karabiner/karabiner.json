@@ -29,6 +29,16 @@
                   {
                     "key_code": "left_control"
                   }
+                ],
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "is_built_in_keyboard": true
+                      }
+                    ]
+                  }
                 ]
               }
             ]
@@ -49,6 +59,16 @@
                 "to": [
                   {
                     "key_code": "f13"
+                  }
+                ],
+                "conditions": [
+                  {
+                    "type": "device_if",
+                    "identifiers": [
+                      {
+                        "is_built_in_keyboard": true
+                      }
+                    ]
                   }
                 ]
               }
@@ -80,11 +100,10 @@
                 "description": "Tap spacebar alone to send Space, hold to act as Left Shift",
                 "conditions": [
                   {
-                    "type": "device_unless",
+                    "type": "device_if",
                     "identifiers": [
                       {
-                        "product_id": 834,
-                        "vendor_id": 1452
+                        "is_built_in_keyboard": true
                       }
                     ]
                   }
@@ -122,11 +141,10 @@
                 },
                 "conditions": [
                   {
-                    "type": "device_unless",
+                    "type": "device_if",
                     "identifiers": [
                       {
-                        "product_id": 834,
-                        "vendor_id": 1452
+                        "is_built_in_keyboard": true
                       }
                     ]
                   }
@@ -159,11 +177,10 @@
                 },
                 "conditions": [
                   {
-                    "type": "device_unless",
+                    "type": "device_if",
                     "identifiers": [
                       {
-                        "product_id": 834,
-                        "vendor_id": 1452
+                        "is_built_in_keyboard": true
                       }
                     ]
                   }
