@@ -32,7 +32,7 @@ useGlobalGaps = true
 [focus]
 crossesMonitorAtEdge = false
 edgeNavigationInterval = 1.5
-followsMouse = true
+followsMouse = false
 followsMouseOnlyFullyVisible = false
 followsWindowToMonitor = false
 lockModifier = "off"
