@@ -1447,11 +1447,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796188298,
-        "narHash": "sha256-N0oCQaXSnPRfIPELj51J4Saj/pxRF5JXDP80OeQ0PzU=",
+        "lastModified": 1796274972,
+        "narHash": "sha256-meGBAIT+s0tVP80M8y7/3fyU+45gAkc5NAufhMcE+bk=",
         "owner": "kawarimidoll",
         "repo": "vim-overlay",
-        "rev": "dfef560e434ad7bcd864a7d6dff6600358086276",
+        "rev": "ec7b7182091eb87be710513713c9619e8b9e2634",
         "type": "github"
       },
       "original": {
