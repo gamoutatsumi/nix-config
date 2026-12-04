@@ -11,7 +11,7 @@
       },
       "locked": {
         "lastModified": 1795960340,
-        "narHash": "sha256-mkj6GjOpiyrIMb0ku8ZFQpzgjRXaeIYKOvIt4dohsA0=",
+        "narHash": "sha256-gSQs9wYI2wH7MK3HOygR1ILi0HpPzTTsbxnr2N+ObxE=",
         "owner": "adroit-app",
         "repo": "Adroit",
         "rev": "0363a99bb532aa31551d70018c34457294e18850",
@@ -181,11 +181,11 @@
     "brew-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1796335302,
-        "narHash": "sha256-9k766Gp3B0HioSCnY7mEG2G80IIZa+SWWlUVPuUPyak=",
+        "lastModified": 1796382268,
+        "narHash": "sha256-C6iePVnGxlsiRTMniQ8lZypMeeOKIjH4reSenAIeyis=",
         "owner": "BatteredBunny",
         "repo": "brew-api",
-        "rev": "eea80e0e57f0d4765cef11282116b957afc54fe4",
+        "rev": "196840a30f9656eb53306594b6b243104b6af45f",
         "type": "github"
       },
       "original": {
@@ -480,11 +480,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796322270,
-        "narHash": "sha256-yeHF5IOZWPQDA3udI868Q9ZMEIVECG+ucalkL4AIu8s=",
+        "lastModified": 1796395185,
+        "narHash": "sha256-OWU5aDtMcPom3qOQTlD9gUtqtuwDka6Lic0vB3xV98g=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "3854f8a145d6702c55cafabd4845701149a8f6f0",
+        "rev": "90449061f7bafc86b5075622165b397f87d8ee0b",
         "type": "github"
       },
       "original": {
@@ -831,11 +831,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796329380,
-        "narHash": "sha256-1EucZyuO+EhI1OxoDvDJxL9dv7p+XvJdpcUV91kf5D8=",
+        "lastModified": 1796383335,
+        "narHash": "sha256-BKUyURWq3cfBdaL4L/A/iYy6rEbAyzCabeNND4WYFEQ=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "6a857f7c6d24407ac519eb96cbce9e198db4894b",
+        "rev": "b4395da61243d9e08fbcbca904c1907e5f12142d",
         "type": "github"
       },
       "original": {
@@ -851,11 +851,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796307954,
-        "narHash": "sha256-28MM0hl6KEPgG7scd1Us9rUWthfelVBws3Ty7VxgwLo=",
+        "lastModified": 1796377686,
+        "narHash": "sha256-IKUK3qthOohu2mNDKiHrzlNTr33DPZ+eDUPnVeLTgSQ=",
         "owner": "natsukium",
         "repo": "mcp-servers-nix",
-        "rev": "eb80e403c30f601f9235d8a3e53210d973d0a596",
+        "rev": "8872e72150d7d551e9cbd9e47009cb6925f92a90",
         "type": "github"
       },
       "original": {
