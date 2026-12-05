@@ -193,8 +193,7 @@
         inputs'.luciole.packages.default
       ];
       config = {
-        common = {
-          default = [ "gtk" ];
+        niri = {
           "org.freedesktop.impl.portal.FileChooser" = [
             "luciole"
             "gtk"
