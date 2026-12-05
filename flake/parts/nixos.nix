@@ -40,6 +40,7 @@
             inputs.agenix.nixosModules.default
             inputs.agenix-rekey.nixosModules.default
             inputs.nix-index-database.nixosModules.default
+            inputs.luciole.nixosModules.default
             ./nixos/hosts/laptop
             ./common
             ./nixos/config.nix

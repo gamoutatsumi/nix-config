@@ -1,6 +1,7 @@
 {
   pkgs,
   upkgs,
+  inputs',
   ...
 }:
 {
@@ -72,6 +73,9 @@
     dconf = {
       enable = true;
     };
+    luciole = {
+      enable = true;
+    };
     niri = {
       enable = true;
       package = pkgs.niri;
@@ -114,6 +118,9 @@
       };
     };
     greetd = {
+      enable = true;
+    };
+    gvfs = {
       enable = true;
     };
     kmscon = {
@@ -183,7 +190,17 @@
       extraPortals = with pkgs; [
         xdg-desktop-portal-gnome
         xdg-desktop-portal-gtk
+        inputs'.luciole.packages.default
       ];
+      config = {
+        common = {
+          default = [ "gtk" ];
+          "org.freedesktop.impl.portal.FileChooser" = [
+            "luciole"
+            "gtk"
+          ];
+        };
+      };
     };
   };
   # keep-sorted end

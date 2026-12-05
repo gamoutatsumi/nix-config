@@ -165,6 +165,14 @@
     llm-agents = {
       url = "github:numtide/llm-agents.nix";
     };
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+      inputs = {
+        nixpkgs = {
+          follows = "nixpkgs";
+        };
+      };
+    };
     mcp-servers-nix = {
       url = "github:natsukium/mcp-servers-nix";
       inputs = {
