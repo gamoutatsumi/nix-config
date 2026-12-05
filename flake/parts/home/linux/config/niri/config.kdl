@@ -465,6 +465,8 @@ binds {
     Mod+M {focus-workspace "chat";}
 }
 
+prefer-no-csd
+
 workspace "chat" {}
 
 window-rule {
