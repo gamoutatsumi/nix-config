@@ -28,6 +28,9 @@ in
             ];
           };
         };
+        backdrop = {
+          enabled = true;
+        };
         bar = {
           default = {
             background_opacity = 0.0;
