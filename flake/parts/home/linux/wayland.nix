@@ -33,7 +33,7 @@ in
         };
         widget = {
           clock = {
-            format = "{:%d/%m (%a) %H:%M}";
+            format = "{:%m/%d (%a) %H:%M}";
           };
         };
         bar = {
