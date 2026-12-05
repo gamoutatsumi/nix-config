@@ -106,8 +106,15 @@
       openFirewall = true;
     };
     displayManager = {
-      regreet = {
+      noctalia-greeter = {
         enable = true;
+        cursorTheme = {
+          name = "macOS";
+          package = pkgs.apple-cursor;
+        };
+      };
+      regreet = {
+        enable = false;
         iconTheme = {
           package = pkgs.tela-icon-theme;
           name = "Tela-blue-dark";
