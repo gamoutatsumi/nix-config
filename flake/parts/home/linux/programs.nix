@@ -154,7 +154,7 @@ in
         powermenu = pkgs.writeShellScript "rofi-power-menu" (builtins.readFile ./config/rofi/powermenu.sh);
       in
       {
-        enable = true;
+        enable = false;
         package = upkgs.rofi;
         settings = {
           font = "IBM Plex Sans JP 14";
