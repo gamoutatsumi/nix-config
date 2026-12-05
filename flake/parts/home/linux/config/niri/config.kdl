@@ -7,6 +7,10 @@
 // Find the full list of options on the wiki:
 // https://yalter.github.io/niri/Configuration:-Input
 include "~/.config/niri/noctalia.kdl"
+layer-rule {
+  match namespace="^noctalia-backdrop"
+  place-within-backdrop true
+}
 input {
     // Next sections include libinput settings.
     // Omitting settings disables them, or leaves them at their default values.
@@ -221,6 +225,7 @@ binds {
     Super+Alt+L repeat=false { spawn-sh "noctalia msg session lock"; }
     Alt+Space repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
     Alt+Tab repeat=false { spawn-sh "noctalia msg window-switcher hold"; }
+    Alt+Shift+Tab repeat=false { spawn-sh "noctalia msg window-switcher hold reverse"; }
 
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
@@ -489,4 +494,46 @@ spawn-at-startup "slack"
 spawn-at-startup "discord"
 output "eDP-1" {
   scale 1
+}
+
+/* Apps: blur them all without xray so it looks more realistic. */
+window-rule {
+  background-effect {
+    blur true
+    xray false
+  }
+}
+
+/*
+  Noctalia
+  Disable xray on all our surfaces so it looks more realistic.
+  Noctalia publishes blur regions automatically when ext-background-effects is available.
+*/
+layer-rule {
+  match namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+  background-effect {
+    xray false
+    // blur false
+  }
+}
+
+/* Enable blur on noctalia's window switcher and disable xray. */
+layer-rule {
+    match namespace="noctalia-window-switcher"
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
+/* You can also fine-tune the blur effect globally. */
+blur {
+  passes 2        // more passes = stronger blur (default: 3)
+  offset 3.0      // sample distance per pass (default: 3.0)
+  noise 0.03      // grain overlay (default: 0.02)
+  saturation 1.0  // color saturation boost (default: 1.5)
+}
+
+switch-events {
+    lid-close { spawn "noctalia" "msg" "session" "lock-and-suspend"; }
 }

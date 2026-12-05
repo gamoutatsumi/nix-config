@@ -139,6 +139,14 @@
         accelProfile = "flat";
       };
     };
+    logind = {
+      settings = {
+        Login = {
+          HandleLidSwitch = "ignore";
+          HandleLidSwitchExternalPower = "ignore";
+        };
+      };
+    };
     openssh = {
       enable = true;
     };
