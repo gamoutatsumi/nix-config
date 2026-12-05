@@ -23,7 +23,7 @@ in
       };
     };
     wayle = {
-      enable = true;
+      enable = false;
       settings = {
         bar = {
           scale = 0.75;
@@ -57,6 +57,12 @@ in
     };
   };
   programs = {
+    noctalia = {
+      enable = true;
+      systemd = {
+        enable = true;
+      };
+    };
     waybar = {
       enable = false;
       systemd = {
