@@ -63,7 +63,7 @@
             };
             denolint = {
               enable = true;
-              package = upkgs.deno."2.8.3";
+              package = upkgs.deno;
             };
             flake-checker = {
               enable = false;
@@ -131,7 +131,7 @@
           };
           deno = {
             enable = true;
-            package = upkgs.deno."2.8.3";
+            package = upkgs.deno;
           };
           jsonfmt = {
             enable = true;
