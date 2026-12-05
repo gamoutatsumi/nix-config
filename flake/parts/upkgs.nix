@@ -9,7 +9,6 @@
   };
   overlays = [
     # keep-sorted start
-    (_: prev: { deno = prev.deno."2.8.3"; })
     inputs.agenix-rekey.overlays.default
     inputs.agenix.overlays.default
     inputs.brew-nix.overlays.default
@@ -18,5 +17,6 @@
     inputs.nix-vscode-extensions.overlays.default
     inputs.vim-overlay.overlays.default
     # keep-sorted end
+    (_: prev: { deno = prev.deno."2.8.3"; })
   ];
 })
