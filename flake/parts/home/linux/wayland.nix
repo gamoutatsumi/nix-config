@@ -76,6 +76,11 @@ in
             path = "${atri_wp}";
           };
         };
+        shell = {
+          greeter_sync = {
+            auto_sync = true;
+          };
+        };
       };
     };
     waybar = {
