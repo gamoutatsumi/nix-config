@@ -73,6 +73,7 @@ in
             auto_sync = true;
           };
           polkit_agent = true;
+          launch_apps_as_systemd_services = true;
         };
       };
     };
