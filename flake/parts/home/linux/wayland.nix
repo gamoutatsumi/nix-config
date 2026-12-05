@@ -31,6 +31,11 @@ in
         backdrop = {
           enabled = true;
         };
+        widget = {
+          clock = {
+            format = "{:%d/%m (%a) %H:%M}";
+          };
+        };
         bar = {
           default = {
             background_opacity = 0.0;
