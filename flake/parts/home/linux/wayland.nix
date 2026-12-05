@@ -31,7 +31,7 @@ in
         bar = {
           default = {
             background_opacity = 0.0;
-            composite_blur = false;
+            compositor_blur = false;
             shadow = false;
             capsule = true;
           };
