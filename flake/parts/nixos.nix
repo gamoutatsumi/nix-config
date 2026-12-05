@@ -30,6 +30,7 @@
           specialArgs = {
             inherit
               inputs
+              inputs'
               upkgs
               username
               self
@@ -79,6 +80,7 @@
           specialArgs = {
             inherit
               inputs
+              inputs'
               upkgs
               username
               self
