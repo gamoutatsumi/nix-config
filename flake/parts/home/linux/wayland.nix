@@ -28,6 +28,14 @@ in
             ];
           };
         };
+        bar = {
+          default = {
+            background_opacity = 0.0;
+            composite_blur = false;
+            shadow = false;
+            capsule = true;
+          };
+        };
         location = {
           auto_locate = true;
         };
