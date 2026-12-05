@@ -38,7 +38,6 @@ icons[shutdown]="\Uf0425"
 icons[cancel]="\Uf0156"
 
 declare -A actions
-actions[lockscreen]="swaylock -f"
 #actions[switchuser]="???"
 actions[logout]="niri msg action quit --skip-confirmation"
 actions[suspend]="systemctl suspend"

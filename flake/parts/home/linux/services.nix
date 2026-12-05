@@ -142,22 +142,6 @@
         enable = false;
       };
     };
-    swayidle = {
-      enable = true;
-      timeouts = [
-        {
-          timeout = 601;
-          command = "${lib.getExe osConfig.programs.niri.package} msg action power-off-monitors";
-        }
-        {
-          timeout = 600;
-          command = "${lib.getExe pkgs.swaylock} -fF";
-        }
-      ];
-      events = {
-        "before-sleep" = "${lib.getExe pkgs.swaylock} -fF";
-      };
-    };
     # keep-sorted end
   };
 }

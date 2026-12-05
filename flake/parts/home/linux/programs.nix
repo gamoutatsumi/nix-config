@@ -176,12 +176,6 @@ in
         open = "xdg-open";
       };
     };
-    swaylock = {
-      enable = true;
-    };
-    obs-studio = {
-      enable = false;
-    };
     firefox = {
       enable = true;
       package = upkgs.firefox;
