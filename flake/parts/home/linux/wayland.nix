@@ -37,6 +37,7 @@ in
             compositor_blur = false;
             shadow = false;
             capsule = true;
+            margin_ends = 0;
           };
         };
         location = {
