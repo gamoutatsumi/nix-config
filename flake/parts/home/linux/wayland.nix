@@ -24,6 +24,7 @@ in
               "gtk4"
               "luciole"
               "niri"
+              "qt"
             ];
           };
         };

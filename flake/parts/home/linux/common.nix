@@ -99,7 +99,7 @@ name=p11-kit-proxy\n";
   qt = {
     enable = true;
     platformTheme = {
-      name = "gtk3";
+      name = "qtct";
     };
   };
   services = {
