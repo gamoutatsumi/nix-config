@@ -104,7 +104,7 @@ in
         })
         # keep-sorted start
         curlFull
-        deno
+        deno."2.8.3"
         docker-credential-helpers
         docker-slim
         doggo

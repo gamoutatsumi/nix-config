@@ -100,6 +100,14 @@
         };
       };
     };
+    deno-overlay = {
+      url = "github:haruki7049/deno-overlay";
+      inputs = {
+        nixpkgs = {
+          follows = "nixpkgs-unstable";
+        };
+      };
+    };
     disko = {
       url = "github:nix-community/disko";
       inputs = {
