@@ -28,6 +28,7 @@ in
           fingerprint = true;
         };
         calendar = {
+          enabled = true;
           account = {
             personal_google = {
               type = "google";
