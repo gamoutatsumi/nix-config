@@ -68,6 +68,7 @@ in
             suspend = {
               timeout = 900;
               action = "lock_and_suspend";
+              enabled = false;
             };
           };
         };
