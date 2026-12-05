@@ -23,6 +23,7 @@ in
               "gtk3"
               "gtk4"
               "luciole"
+              "niri"
             ];
           };
         };
