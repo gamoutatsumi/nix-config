@@ -27,6 +27,15 @@ in
           dnd = false;
           fingerprint = true;
         };
+        calendar = {
+          account = {
+            personal_google = {
+              type = "google";
+              name = "personal";
+              calendars = [ ];
+            };
+          };
+        };
         idle = {
           behavior_order = [
             "lock"
