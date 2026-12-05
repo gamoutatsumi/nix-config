@@ -13,6 +13,14 @@ in
         enable = true;
       };
       settings = {
+        theme = {
+          mode = "dark";
+          shell_mode = "follow";
+          source = "wallpaper";
+        };
+        location = {
+          auto_locate = true;
+        };
         lockscreen = {
           enabled = true;
           lock_before_suspend = true;
