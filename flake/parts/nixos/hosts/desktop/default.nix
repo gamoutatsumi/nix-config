@@ -47,6 +47,7 @@ in
       };
     };
     kernelModules = [ "kvm-intel" ];
+    kernelPackages = pkgs.linuxPackages_zen;
     loader = {
       efi = {
         canTouchEfiVariables = true;
