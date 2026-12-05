@@ -33,6 +33,9 @@
         gtk-enable-primary-paste = false;
         gtk-im-module = "fcitx";
       };
+      extraCss = ''
+        @import url("noctalia.css");
+      '';
     };
     gtk4 = {
       extraConfig = {
@@ -40,14 +43,17 @@
         gtk-enable-primary-paste = false;
         gtk-im-module = "fcitx";
       };
+      extraCss = ''
+        @import url("noctalia.css");
+      '';
     };
     iconTheme = {
       package = pkgs.tela-icon-theme;
       name = "Tela-blue-dark";
     };
     theme = {
-      package = pkgs.orchis-theme;
-      name = "Orchis-Dark";
+      package = pkgs.adw-gtk3;
+      name = "adw-gtk3-dark";
     };
     # keep-sorted end
   };

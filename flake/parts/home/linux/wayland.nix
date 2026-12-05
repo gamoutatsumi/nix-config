@@ -17,6 +17,14 @@ in
           mode = "dark";
           shell_mode = "follow";
           source = "wallpaper";
+          templates = {
+            enable_builtin_templates = true;
+            builtin_ids = [
+              "gtk3"
+              "gtk4"
+              "luciole"
+            ];
+          };
         };
         location = {
           auto_locate = true;
