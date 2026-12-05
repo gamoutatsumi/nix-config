@@ -8,7 +8,7 @@ in
 {
   services = {
     hyprpaper = {
-      enable = true;
+      enable = false;
       settings = {
         ipc = "on";
         splash = false;
@@ -61,6 +61,15 @@ in
       enable = true;
       systemd = {
         enable = true;
+      };
+      settings = {
+        wallpaper = {
+          enabled = true;
+          fill_mode = "fit";
+          default = {
+            path = "${atri_wp}";
+          };
+        };
       };
     };
     waybar = {
