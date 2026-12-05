@@ -181,11 +181,11 @@
     "brew-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1796437049,
-        "narHash": "sha256-pux3V4FXQs17k2XoX/PCz3fJDEKrrt/znJNTFaOCnBs=",
+        "lastModified": 1796470305,
+        "narHash": "sha256-PPgxC6nWpTAtWXc/eP0f6nFp1eAUPDmI3ly02EvwMNs=",
         "owner": "BatteredBunny",
         "repo": "brew-api",
-        "rev": "625b66b4c179a9d8ad3204faee40e2701467d035",
+        "rev": "92e9487d349d3636ac9100340268ab3933799d67",
         "type": "github"
       },
       "original": {
@@ -1609,11 +1609,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794244210,
-        "narHash": "sha256-7nqo6Y3hc9J38O/7xzOTq+vnZnoVKVMf16TyDBq72wE=",
+        "lastModified": 1796470725,
+        "narHash": "sha256-qkMYEVhgHMBX1Dp/spn7uSA+Vw7o9nvl6LUe2FmomD8=",
         "owner": "xremap",
         "repo": "nix-flake",
-        "rev": "0c48328034c0a6527a0e385555629b65c7db7a8b",
+        "rev": "d62ab7b014e793b9d9a628fd6526c6bd023cb044",
         "type": "github"
       },
       "original": {
