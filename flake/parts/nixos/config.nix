@@ -112,6 +112,7 @@
           name = "macOS";
           package = pkgs.apple-cursor;
         };
+        passwordlessSyncUsers = [ "gamoutatsumi" ];
       };
       regreet = {
         enable = false;

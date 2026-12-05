@@ -63,6 +63,12 @@ in
         enable = true;
       };
       settings = {
+        lockscreen = {
+          enabled = true;
+          lock_before_suspend = true;
+          dnd = false;
+          fingerprint = true;
+        };
         wallpaper = {
           enabled = true;
           fill_mode = "fit";
