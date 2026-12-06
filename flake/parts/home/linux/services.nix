@@ -3,6 +3,7 @@
   nixosConfig,
   lib,
   osConfig,
+  config,
   ...
 }:
 {
@@ -123,9 +124,9 @@
         };
       };
     };
-    mpdris2 = {
+    mpdris2-rs = {
       enable = true;
-      notifications = true;
+      host = "${config.services.mpd.network.listenAddress}:${config.services.mpd.network.port}";
     };
     mpris-proxy = {
       enable = true;

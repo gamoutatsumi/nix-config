@@ -7,6 +7,7 @@
 {
   # keep-sorted start block=yes
   dconf = {
+    enable = true;
     settings = {
       "org/gnome/desktop/interface" = {
         color-scheme = "prefer-dark";
@@ -99,7 +100,8 @@ name=p11-kit-proxy\n";
   qt = {
     enable = true;
     platformTheme = {
-      name = "qtct";
+      name = "qt6ct";
+      package = pkgs.qt6Packages.qt6ct;
     };
   };
   services = {
