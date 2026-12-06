@@ -126,7 +126,7 @@
     };
     mpdris2-rs = {
       enable = true;
-      host = "${config.services.mpd.network.listenAddress}:${config.services.mpd.network.port}";
+      host = "${config.services.mpd.network.listenAddress}:${toString config.services.mpd.network.port}";
     };
     mpris-proxy = {
       enable = true;
