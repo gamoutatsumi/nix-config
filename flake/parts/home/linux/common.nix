@@ -126,7 +126,7 @@ name=p11-kit-proxy\n";
         "${config.programs.discord.package}/share/applications/discord.desktop"
         "${pkgs.slack}/share/applications/slack.desktop"
       ];
-      readonly = true;
+      readOnly = true;
     };
     userDirs = {
       enable = true;
