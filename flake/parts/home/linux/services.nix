@@ -123,7 +123,7 @@
         };
       };
     };
-    mpdris2 = {
+    mpdris2-rs = {
       enable = true;
     };
     mpris-proxy = {
