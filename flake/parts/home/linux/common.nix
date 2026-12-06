@@ -99,6 +99,14 @@ name=p11-kit-proxy\n";
   };
   qt = {
     enable = true;
+    qt6ctSettings = {
+      Appearance = {
+        color_scheme_path = "${config.xdg.configHome}/qt6ct/colors/noctalia.conf";
+        custom_palette = true;
+        standard_dialogs = "default";
+        style = "Fusion";
+      };
+    };
     platformTheme = {
       name = "qt6ct";
       package = pkgs.qt6Packages.qt6ct;
