@@ -97,6 +97,10 @@ in
           };
         };
         shell = {
+          launcher = {
+            layout = "full";
+            show_session_button = false;
+          };
           greeter_sync = {
             auto_sync = true;
           };
