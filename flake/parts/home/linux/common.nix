@@ -120,6 +120,9 @@ name=p11-kit-proxy\n";
     };
   };
   xdg = {
+    autostart = {
+      enable = true;
+    };
     userDirs = {
       enable = true;
     };
