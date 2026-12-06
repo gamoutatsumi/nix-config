@@ -123,8 +123,9 @@
         };
       };
     };
-    mpdris2-rs = {
+    mpdris2 = {
       enable = true;
+      notifications = true;
     };
     mpris-proxy = {
       enable = true;
