@@ -122,6 +122,11 @@ name=p11-kit-proxy\n";
   xdg = {
     autostart = {
       enable = true;
+      entries = [
+        "${config.programs.discord.package}/share/applications/discord.desktop"
+        "${pkgs.slack}/share/applications/slack.desktop"
+      ];
+      readonly = true;
     };
     userDirs = {
       enable = true;

@@ -490,8 +490,6 @@ window-rule {
     proportion 1.0
   }
 }
-spawn-at-startup "slack"
-spawn-at-startup "discord"
 output "eDP-1" {
   scale 1
 }
