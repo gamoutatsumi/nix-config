@@ -21,6 +21,7 @@ in
         ledger-live-desktop
         lssecret
         pavucontrol
+        plattenalbum
         playerctl
         seahorse
         slack
