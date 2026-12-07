@@ -13,7 +13,6 @@
         # keep-sorted start block=yes
         container
         docker-client
-        omniwm
         # keep-sorted end
       ])
       ++ [ inputs'.arto.packages.default ];
@@ -135,6 +134,7 @@
     };
     omniwm = {
       enable = true;
+      package = upkgs.omniwm;
       settings = ./omniwm/settings.toml;
     };
     rbw = {
