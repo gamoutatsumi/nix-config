@@ -1,6 +1,5 @@
 {
   pkgs,
-  nixosConfig,
   lib,
   osConfig,
   config,
@@ -9,12 +8,6 @@
 {
   services = {
     # keep-sorted start block=yes
-    blueman-applet = {
-      inherit (nixosConfig.services.blueman) enable;
-    };
-    cliphist = {
-      enable = true;
-    };
     emacs = {
       enable = false;
       client = {
@@ -89,12 +82,6 @@
         }
       ];
     };
-    mako = {
-      enable = false;
-      settings = {
-        default-timeout = 5000;
-      };
-    };
     mpd = {
       enable = true;
       package = pkgs.mpd.overrideAttrs (
@@ -115,15 +102,6 @@
         }
       '';
     };
-    mpd-discord-rpc = {
-      enable = false;
-      settings = {
-        format = {
-          large_image = "";
-          small_image = "";
-        };
-      };
-    };
     mpdris2-rs = {
       enable = true;
       host = "${config.services.mpd.network.listenAddress}:${toString config.services.mpd.network.port}";
@@ -131,18 +109,8 @@
     mpris-proxy = {
       enable = true;
     };
-    network-manager-applet = {
-      inherit (nixosConfig.networking.networkmanager) enable;
-    };
     playerctld = {
       enable = true;
-    };
-    screen-locker = {
-      enable = false;
-      lockCmd = "${lib.getExe' pkgs.systemd "loginctl"} lock-sessions";
-      xautolock = {
-        enable = false;
-      };
     };
     # keep-sorted end
   };
