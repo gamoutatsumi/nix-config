@@ -8,25 +8,25 @@
 {
   anthropic-official-marketplace = {
     pname = "anthropic-official-marketplace";
-    version = "6985b2d88dc08b4a0d202f5f0301f02e360b9cb1";
+    version = "c089d18a459b7dbe7f9bef0b72051eff412c5f80";
     src = fetchFromGitHub {
       owner = "anthropics";
       repo = "claude-plugins-official";
-      rev = "6985b2d88dc08b4a0d202f5f0301f02e360b9cb1";
+      rev = "c089d18a459b7dbe7f9bef0b72051eff412c5f80";
       fetchSubmodules = false;
-      sha256 = "sha256-4o4BbW198W0HFRLfD22Cld6h2xP2jJj/8kwoql/XH+Y=";
+      sha256 = "sha256-2hh/KoXobncje8WupaKbMgT/SkFkh6OEfbEeaN+Jjww=";
     };
-    date = "2026-11-24";
+    date = "2026-12-08";
   };
   codecompanion-nvim = {
     pname = "codecompanion-nvim";
-    version = "v20.3.0";
+    version = "v20.5.0";
     src = fetchFromGitHub {
       owner = "olimorris";
       repo = "codecompanion.nvim";
-      rev = "v20.3.0";
+      rev = "v20.5.0";
       fetchSubmodules = false;
-      sha256 = "sha256-aCd6Ul8gDhJrx8ApkRVmFexSYeS+cRUiIUqpWg2hyTo=";
+      sha256 = "sha256-0I/ejap4J5Y6aBFbIsPUpQTdrAg8Q6aXOayYk/82SmQ=";
     };
   };
   denops-vim = {
@@ -194,13 +194,13 @@
   };
   pstack-claude = {
     pname = "pstack-claude";
-    version = "v0.9.155";
+    version = "v0.9.179";
     src = fetchFromGitHub {
       owner = "michael-denyer";
       repo = "pstack-claude";
-      rev = "v0.9.155";
+      rev = "v0.9.179";
       fetchSubmodules = false;
-      sha256 = "sha256-mLtz4au3kks0fAmGUq6FTBqRmUk43y3pUFqcUYm9pkI=";
+      sha256 = "sha256-uTdy9XKLJOL4sHbxvIF0HZcsIplZC29v2jSyiU2yD5o=";
     };
   };
   statuscol-nvim = {
@@ -217,13 +217,13 @@
   };
   yomiyasu = {
     pname = "yomiyasu";
-    version = "v3.4.0";
+    version = "v3.4.1";
     src = fetchFromGitHub {
       owner = "nanaism";
       repo = "yomiyasu";
-      rev = "v3.4.0";
+      rev = "v3.4.1";
       fetchSubmodules = false;
-      sha256 = "sha256-df6sdmB1n+UkpMviEhN5Y4HAFtiJPdm3Mwdx1nNtnVw=";
+      sha256 = "sha256-fFMFGMrXDIhUTHnzn/wFU3rRw2mFw2diGf2lT9iXxiw=";
     };
   };
 }
