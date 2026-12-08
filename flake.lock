@@ -908,15 +908,16 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796698638,
-        "narHash": "sha256-YUAyY402e7BPijIbRventHb/jzKlikEGnNptJ/aCE0U=",
+        "lastModified": 1796336507,
+        "narHash": "sha256-RG+wFLJzWI58MYYsb4v0D716NYIXMO8vHc/CYX0OqV0=",
         "owner": "noctalia-dev",
         "repo": "luciole",
-        "rev": "4399c6ca297478292e8ce2de66490bdfb1195f11",
+        "rev": "785dcadc9e39d3f1b8aaad7866c1285a4be66460",
         "type": "github"
       },
       "original": {
         "owner": "noctalia-dev",
+        "ref": "v1.0.0",
         "repo": "luciole",
         "type": "github"
       }
@@ -1178,11 +1179,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "lastModified": 1795761588,
+        "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
+        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",

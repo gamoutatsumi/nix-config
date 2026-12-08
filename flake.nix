@@ -168,7 +168,7 @@
       url = "github:numtide/llm-agents.nix";
     };
     luciole = {
-      url = "github:noctalia-dev/luciole";
+      url = "github:noctalia-dev/luciole/v1.0.0";
     };
     mcp-servers-nix = {
       url = "github:natsukium/mcp-servers-nix";
