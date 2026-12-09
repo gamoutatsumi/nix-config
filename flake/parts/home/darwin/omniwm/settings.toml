@@ -668,19 +668,19 @@ binding = "Unassigned"
 id = "moveColumnToWorkspace.8"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Hyper+Control+H"
 id = "move.left"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Hyper+Control+J"
 id = "move.down"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Hyper+Control+K"
 id = "move.up"
 
 [[hotkeys]]
-binding = "Unassigned"
+binding = "Hyper+Control+L"
 id = "move.right"
 
 [[hotkeys]]
@@ -760,11 +760,11 @@ binding = "Unassigned"
 id = "toggleNativeFullscreen"
 
 [[hotkeys]]
-binding = "Hyper+Control+H"
+binding = "Unassigned"
 id = "moveColumn.left"
 
 [[hotkeys]]
-binding = "Hyper+Control+L"
+binding = "Unassigned"
 id = "moveColumn.right"
 
 [[hotkeys]]
