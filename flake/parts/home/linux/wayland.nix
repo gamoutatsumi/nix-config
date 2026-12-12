@@ -25,6 +25,9 @@ in
               "luciole"
               "niri"
               "qt"
+              "fcitx5"
+              "obs"
+              "gimp"
             ];
           };
         };
