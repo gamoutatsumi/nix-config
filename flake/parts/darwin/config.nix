@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+_: {
   # keep-sorted start block=yes
   homebrew = {
     enable = true;
@@ -69,7 +69,6 @@
     };
     linux-builder = {
       enable = true;
-      package = pkgs.darwin.linux-builder-vz;
       ephemeral = true;
       systems = [
         "aarch64-linux"
