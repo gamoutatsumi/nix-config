@@ -54,10 +54,6 @@ fetch.github = "theHamsta/nvim-dap-virtual-text"
 src.github = "JDimproved/JDim"
 fetch.github = "JDimproved/JDim"
 
-[codecompanion-nvim]
-src.github = "olimorris/codecompanion.nvim"
-fetch.github = "olimorris/codecompanion.nvim"
-
 [openai-codex-marketplace]
 src.git = "https://github.com/openai/codex-plugin-cc"
 fetch.github = "openai/codex-plugin-cc"

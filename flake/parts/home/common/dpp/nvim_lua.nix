@@ -20,11 +20,5 @@ in
       path = nvim_lua.statuscol;
       hooks_file = [ ./hooks/statuscol.lua ];
     }
-    {
-      repo = "olimorris/codecompanion.nvim";
-      name = "codecompanion.nvim";
-      path = nvim_lua.codecompanion;
-      hooks_file = [ ./hooks/codecompanion.lua ];
-    }
   ];
 }
