@@ -1,4 +1,4 @@
-{
+{ pkgs, ... }: {
   # keep-sorted start block=yes
   homebrew = {
     enable = true;
@@ -67,8 +67,15 @@
     settings = {
       sandbox = false;
       max-jobs = "auto";
-      extra-platforms = [ "aarch64-linux" ];
       always-allow-substitutes = true;
+    };
+    linux-builder = {
+      enable = true;
+      package = pkgs.darwin.linux-builder-vz;
+      systems = [
+        "aarch64-linux"
+        "x86_64-linux"
+      ];
     };
     extraOptions = ''
       build-users-group = nixbld
