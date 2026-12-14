@@ -1,4 +1,4 @@
-_: {
+{ pkgs, ... }: {
   # keep-sorted start block=yes
   homebrew = {
     enable = true;
@@ -66,10 +66,15 @@ _: {
   nix = {
     settings = {
       trusted-users = [ "@admin" ];
+      extra-platforms = [
+        "aarch64-linux"
+        "x86_64-linux"
+      ];
     };
     linux-builder = {
       enable = true;
       ephemeral = true;
+      package = pkgs.darwin.linux-builder-vz;
       systems = [
         "aarch64-linux"
         "x86_64-linux"
