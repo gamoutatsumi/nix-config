@@ -65,7 +65,7 @@
   };
   nix = {
     linux-builder = {
-      enable = false;
+      enable = true;
       package = pkgs.darwin.linux-builder-vz;
       systems = [
         "aarch64-linux"
