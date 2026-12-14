@@ -64,11 +64,6 @@
     };
   };
   nix = {
-    settings = {
-      sandbox = false;
-      max-jobs = "auto";
-      always-allow-substitutes = true;
-    };
     linux-builder = {
       enable = true;
       package = pkgs.darwin.linux-builder-vz;

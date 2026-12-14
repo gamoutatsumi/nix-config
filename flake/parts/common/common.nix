@@ -3,6 +3,7 @@
   pkgs,
   username,
   self,
+  lib,
   ...
 }:
 {
@@ -31,6 +32,10 @@
       };
     };
     settings = {
+      sandbox = lib.mkForce true;
+      sandbox-fallback = lib.mkForce false;
+      max-jobs = "auto";
+      always-allow-substitutes = true;
       substituters = [
         "https://nix-community.cachix.org/"
       ];
