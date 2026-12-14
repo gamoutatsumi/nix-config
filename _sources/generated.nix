@@ -18,17 +18,6 @@
     };
     date = "2026-12-11";
   };
-  codecompanion-nvim = {
-    pname = "codecompanion-nvim";
-    version = "v20.6.0";
-    src = fetchFromGitHub {
-      owner = "olimorris";
-      repo = "codecompanion.nvim";
-      rev = "v20.6.0";
-      fetchSubmodules = false;
-      sha256 = "sha256-hB86aPFbKRnE6zyjB7De2lKWlJqzuOR1pM8Re0M+Iq0=";
-    };
-  };
   denops-vim = {
     pname = "denops-vim";
     version = "v8.0.2";

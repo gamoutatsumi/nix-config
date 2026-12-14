@@ -20,27 +20,6 @@
         },
         "version": "c976f697a0dd0ea98e9836908c6954f490674239"
     },
-    "codecompanion-nvim": {
-        "cargoLock": null,
-        "date": null,
-        "extract": null,
-        "name": "codecompanion-nvim",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "olimorris",
-            "repo": "codecompanion.nvim",
-            "rev": "v20.6.0",
-            "sha256": "sha256-hB86aPFbKRnE6zyjB7De2lKWlJqzuOR1pM8Re0M+Iq0=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v20.6.0"
-    },
     "denops-vim": {
         "cargoLock": null,
         "date": null,
