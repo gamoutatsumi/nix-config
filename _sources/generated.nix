@@ -8,25 +8,25 @@
 {
   anthropic-official-marketplace = {
     pname = "anthropic-official-marketplace";
-    version = "c089d18a459b7dbe7f9bef0b72051eff412c5f80";
+    version = "c976f697a0dd0ea98e9836908c6954f490674239";
     src = fetchFromGitHub {
       owner = "anthropics";
       repo = "claude-plugins-official";
-      rev = "c089d18a459b7dbe7f9bef0b72051eff412c5f80";
+      rev = "c976f697a0dd0ea98e9836908c6954f490674239";
       fetchSubmodules = false;
-      sha256 = "sha256-2hh/KoXobncje8WupaKbMgT/SkFkh6OEfbEeaN+Jjww=";
+      sha256 = "sha256-YpD1aY2qbQWz56v7EeuQDZNbUCZTEbecILQQN08uPJ0=";
     };
-    date = "2026-12-08";
+    date = "2026-12-11";
   };
   codecompanion-nvim = {
     pname = "codecompanion-nvim";
-    version = "v20.5.0";
+    version = "v20.6.0";
     src = fetchFromGitHub {
       owner = "olimorris";
       repo = "codecompanion.nvim";
-      rev = "v20.5.0";
+      rev = "v20.6.0";
       fetchSubmodules = false;
-      sha256 = "sha256-0I/ejap4J5Y6aBFbIsPUpQTdrAg8Q6aXOayYk/82SmQ=";
+      sha256 = "sha256-hB86aPFbKRnE6zyjB7De2lKWlJqzuOR1pM8Re0M+Iq0=";
     };
   };
   denops-vim = {
@@ -99,15 +99,15 @@
   };
   nvim-dap = {
     pname = "nvim-dap";
-    version = "cfa2d58f4537aca6ca83e2de1a0d9f1491121264";
+    version = "844fb68fb8716fb85e68e133668f4f195ac7aa5f";
     src = fetchFromGitHub {
       owner = "mfussenegger";
       repo = "nvim-dap";
-      rev = "cfa2d58f4537aca6ca83e2de1a0d9f1491121264";
+      rev = "844fb68fb8716fb85e68e133668f4f195ac7aa5f";
       fetchSubmodules = false;
-      sha256 = "sha256-9T6EL8mZ1rddDXBNvkh68jQSKK1bhi73IvyD6v464x8=";
+      sha256 = "sha256-Niy5bMAILa6TGH3uNyni7HGoiMdW4Zv4jdq5422R4i0=";
     };
-    date = "2026-09-11";
+    date = "2026-12-10";
   };
   nvim-dap-go = {
     pname = "nvim-dap-go";
@@ -194,13 +194,13 @@
   };
   pstack-claude = {
     pname = "pstack-claude";
-    version = "v0.9.179";
+    version = "v0.9.186";
     src = fetchFromGitHub {
       owner = "michael-denyer";
       repo = "pstack-claude";
-      rev = "v0.9.179";
+      rev = "v0.9.186";
       fetchSubmodules = false;
-      sha256 = "sha256-uTdy9XKLJOL4sHbxvIF0HZcsIplZC29v2jSyiU2yD5o=";
+      sha256 = "sha256-OICUDYrlv8yvIije/kZkn/E/tRb+/4/RrFzrAytcspA=";
     };
   };
   statuscol-nvim = {
@@ -217,13 +217,13 @@
   };
   yomiyasu = {
     pname = "yomiyasu";
-    version = "v3.4.1";
+    version = "v3.5.1";
     src = fetchFromGitHub {
       owner = "nanaism";
       repo = "yomiyasu";
-      rev = "v3.4.1";
+      rev = "v3.5.1";
       fetchSubmodules = false;
-      sha256 = "sha256-fFMFGMrXDIhUTHnzn/wFU3rRw2mFw2diGf2lT9iXxiw=";
+      sha256 = "sha256-fwrwAn+KnhgNu9zdkk9v+weHOhGRikzUQErb58NP9Oc=";
     };
   };
 }

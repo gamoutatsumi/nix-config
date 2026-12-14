@@ -1,7 +1,7 @@
 {
     "anthropic-official-marketplace": {
         "cargoLock": null,
-        "date": "2026-12-08",
+        "date": "2026-12-11",
         "extract": null,
         "name": "anthropic-official-marketplace",
         "passthru": null,
@@ -13,12 +13,12 @@
             "name": null,
             "owner": "anthropics",
             "repo": "claude-plugins-official",
-            "rev": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
-            "sha256": "sha256-2hh/KoXobncje8WupaKbMgT/SkFkh6OEfbEeaN+Jjww=",
+            "rev": "c976f697a0dd0ea98e9836908c6954f490674239",
+            "sha256": "sha256-YpD1aY2qbQWz56v7EeuQDZNbUCZTEbecILQQN08uPJ0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+        "version": "c976f697a0dd0ea98e9836908c6954f490674239"
     },
     "codecompanion-nvim": {
         "cargoLock": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "olimorris",
             "repo": "codecompanion.nvim",
-            "rev": "v20.5.0",
-            "sha256": "sha256-0I/ejap4J5Y6aBFbIsPUpQTdrAg8Q6aXOayYk/82SmQ=",
+            "rev": "v20.6.0",
+            "sha256": "sha256-hB86aPFbKRnE6zyjB7De2lKWlJqzuOR1pM8Re0M+Iq0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v20.5.0"
+        "version": "v20.6.0"
     },
     "denops-vim": {
         "cargoLock": null,
@@ -169,7 +169,7 @@
     },
     "nvim-dap": {
         "cargoLock": null,
-        "date": "2026-09-11",
+        "date": "2026-12-10",
         "extract": null,
         "name": "nvim-dap",
         "passthru": null,
@@ -181,12 +181,12 @@
             "name": null,
             "owner": "mfussenegger",
             "repo": "nvim-dap",
-            "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
-            "sha256": "sha256-9T6EL8mZ1rddDXBNvkh68jQSKK1bhi73IvyD6v464x8=",
+            "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
+            "sha256": "sha256-Niy5bMAILa6TGH3uNyni7HGoiMdW4Zv4jdq5422R4i0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264"
+        "version": "844fb68fb8716fb85e68e133668f4f195ac7aa5f"
     },
     "nvim-dap-go": {
         "cargoLock": null,
@@ -349,12 +349,12 @@
             "name": null,
             "owner": "michael-denyer",
             "repo": "pstack-claude",
-            "rev": "v0.9.179",
-            "sha256": "sha256-uTdy9XKLJOL4sHbxvIF0HZcsIplZC29v2jSyiU2yD5o=",
+            "rev": "v0.9.186",
+            "sha256": "sha256-OICUDYrlv8yvIije/kZkn/E/tRb+/4/RrFzrAytcspA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.9.179"
+        "version": "v0.9.186"
     },
     "statuscol-nvim": {
         "cargoLock": null,
@@ -391,11 +391,11 @@
             "name": null,
             "owner": "nanaism",
             "repo": "yomiyasu",
-            "rev": "v3.4.1",
-            "sha256": "sha256-fFMFGMrXDIhUTHnzn/wFU3rRw2mFw2diGf2lT9iXxiw=",
+            "rev": "v3.5.1",
+            "sha256": "sha256-fwrwAn+KnhgNu9zdkk9v+weHOhGRikzUQErb58NP9Oc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v3.4.1"
+        "version": "v3.5.1"
     }
 }
