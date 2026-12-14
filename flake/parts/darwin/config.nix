@@ -72,7 +72,7 @@
       ];
     };
     linux-builder = {
-      enable = true;
+      enable = false;
       ephemeral = true;
       package = pkgs.darwin.linux-builder-vz;
       systems = [
