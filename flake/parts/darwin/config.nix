@@ -21,7 +21,6 @@
       "karabiner-elements"
       "macskk"
       "obsidian"
-      "thaw"
       "tinycast"
       "vivaldi"
       # keep-sorted end
