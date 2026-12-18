@@ -84,6 +84,7 @@ in
         plemoljp
         plemoljp-nf
         q-text-as-data
+        s5cmd
         sheldon
         ssm-session-manager-plugin
         unar
