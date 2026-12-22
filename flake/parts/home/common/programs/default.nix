@@ -161,6 +161,7 @@ in
         doCheck = false;
       });
       enableZshIntegration = true;
+      enableGitIntegration = true;
       nix-direnv = {
         enable = true;
       };
@@ -210,7 +211,6 @@ in
     git = {
       enable = true;
       ignores = [
-        ".direnv"
         ".envrc"
         ".DS_Store"
         ".vscode"
