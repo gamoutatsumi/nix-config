@@ -511,6 +511,9 @@ in
     #     };
     #   };
     # };
+    mise = {
+      enable = true;
+    };
     # keep-sorted end
   };
   # keep-sorted end
