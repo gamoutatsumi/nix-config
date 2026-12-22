@@ -178,6 +178,14 @@
         };
       };
     };
+    mise = {
+      url = "github:jdx/mise/v2026.12.15";
+      inputs = {
+        nixpkgs = {
+          follows = "nixpkgs-unstable";
+        };
+      };
+    };
     neovim-nightly-overlay = {
       url = "github:nix-community/neovim-nightly-overlay";
       inputs = {
