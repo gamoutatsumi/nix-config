@@ -102,6 +102,9 @@
         };
       };
     };
+    den = {
+      url = "github:denful/den";
+    };
     deno-overlay = {
       url = "github:haruki7049/deno-overlay";
       inputs = {
@@ -155,6 +158,9 @@
           follows = "nixpkgs";
         };
       };
+    };
+    import-tree = {
+      url = "github:vic/import-tree";
     };
     kakehashi = {
       url = "github:atusy/kakehashi/v1.0.0";
