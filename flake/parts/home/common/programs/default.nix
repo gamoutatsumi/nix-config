@@ -16,7 +16,6 @@ let
   lspServers =
     (with pkgs; [
       nixd
-      openstackclient-full
     ])
     ++ (with upkgs; [
       # keep-sorted start
@@ -79,6 +78,7 @@ in
         noto-fonts-cjk-sans
         noto-fonts-cjk-serif
         noto-fonts-color-emoji
+        openstackclient-full
         paperkey
         picocom
         plemoljp
