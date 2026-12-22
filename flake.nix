@@ -317,6 +317,7 @@
             inputs.pre-commit-hooks.flakeModule
             inputs.treefmt-nix.flakeModule
             inputs.agenix-rekey.flakeModule
+            inputs.den.flakeModule
             ./flake/parts/perSystem.nix
             ./flake/parts/apps.nix
             ./flake/parts/darwin.nix
