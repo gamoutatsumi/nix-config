@@ -11,6 +11,10 @@
         name = "abue-ammar/tinycast";
         trusted = true;
       }
+      {
+        name = "thaw-app/tap";
+        trusted = true;
+      }
     ];
     casks = [
       # keep-sorted start
@@ -21,6 +25,7 @@
       "karabiner-elements"
       "macskk"
       "obsidian"
+      "thaw-app/tap/thaw@2"
       "tinycast"
       "vivaldi"
       # keep-sorted end
