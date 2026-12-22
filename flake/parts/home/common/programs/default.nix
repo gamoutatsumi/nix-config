@@ -512,7 +512,7 @@ in
     #   };
     # };
     mise = {
-      enable = true;
+      enable = false;
       package = inputs'.mise.packages.default;
     };
     # keep-sorted end
