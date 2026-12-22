@@ -73,24 +73,6 @@
     arto = {
       url = "github:arto-app/Arto/v0.47.3";
     };
-    brew-api = {
-      url = "github:BatteredBunny/brew-api";
-      flake = false;
-    };
-    brew-nix = {
-      url = "github:BatteredBunny/brew-nix";
-      inputs = {
-        nixpkgs = {
-          follows = "nixpkgs-unstable";
-        };
-        nix-darwin = {
-          follows = "nix-darwin";
-        };
-        brew-api = {
-          follows = "brew-api";
-        };
-      };
-    };
     darwin-vz-nix = {
       url = "github:takeokunn/darwin-vz-nix/v0.1.0";
       inputs = {

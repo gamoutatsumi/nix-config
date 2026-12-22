@@ -178,48 +178,6 @@
         "type": "github"
       }
     },
-    "brew-api": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797895828,
-        "narHash": "sha256-bWyabRMu7zvW+Xvv9g39ufEt+hfxoL+i//n2ddrsnSY=",
-        "owner": "BatteredBunny",
-        "repo": "brew-api",
-        "rev": "549b3574e532eb48a16436d6b1cc234eddc8101c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "BatteredBunny",
-        "repo": "brew-api",
-        "type": "github"
-      }
-    },
-    "brew-nix": {
-      "inputs": {
-        "brew-api": [
-          "brew-api"
-        ],
-        "nix-darwin": [
-          "nix-darwin"
-        ],
-        "nixpkgs": [
-          "nixpkgs-unstable"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792145718,
-        "narHash": "sha256-h5Go3/IBRHALRrzPivujltNar/XlQ8zddcI4tHdn5Bw=",
-        "owner": "BatteredBunny",
-        "repo": "brew-nix",
-        "rev": "c9d44a9d6014dd47c7ac542dccf89b607e3faa12",
-        "type": "github"
-      },
-      "original": {
-        "owner": "BatteredBunny",
-        "repo": "brew-nix",
-        "type": "github"
-      }
-    },
     "bun2nix": {
       "inputs": {
         "flake-parts": [
@@ -1324,8 +1282,6 @@
         "agenix_orig": "agenix_orig",
         "agent-skills": "agent-skills",
         "arto": "arto",
-        "brew-api": "brew-api",
-        "brew-nix": "brew-nix",
         "darwin-vz-nix": "darwin-vz-nix",
         "den": "den",
         "deno-overlay": "deno-overlay",

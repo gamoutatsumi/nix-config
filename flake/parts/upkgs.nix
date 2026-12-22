@@ -11,7 +11,6 @@
     # keep-sorted start
     inputs.agenix-rekey.overlays.default
     inputs.agenix.overlays.default
-    inputs.brew-nix.overlays.default
     inputs.deno-overlay.overlays.deno-overlay
     inputs.emacs-overlay.overlays.default
     inputs.nix-vscode-extensions.overlays.default
