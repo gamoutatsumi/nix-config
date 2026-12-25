@@ -167,7 +167,7 @@
       };
     };
     mise = {
-      url = "github:jdx/mise/v2026.12.15";
+      url = "github:jdx/mise/v2026.12.17";
       inputs = {
         nixpkgs = {
           follows = "nixpkgs-unstable";
