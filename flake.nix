@@ -71,7 +71,7 @@
       };
     };
     arto = {
-      url = "github:arto-app/Arto/v0.47.3";
+      url = "github:arto-app/Arto/v0.47.4";
     };
     darwin-vz-nix = {
       url = "github:takeokunn/darwin-vz-nix/v0.1.0";
@@ -115,7 +115,7 @@
       };
     };
     felis = {
-      url = "github:felis-terminal/felis/v0.4.1";
+      url = "github:felis-terminal/felis/v0.5.1";
       inputs = {
         nixpkgs = {
           follows = "nixpkgs-unstable";
