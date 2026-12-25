@@ -480,37 +480,6 @@ in
         };
       };
     };
-    # herdr = {
-    #   enable = true;
-    #   settings = {
-    #     keys = {
-    #       command = [ ];
-    #       prefix = "ctrl+s";
-    #     };
-    #     onboarding = false;
-    #     terminal = {
-    #       default_shell = "zsh";
-    #       new_cwd = "follow";
-    #       shell_mode = "auto";
-    #     };
-    #     ui = {
-    #       agent_panel_sort = "priority";
-    #       sidebar_width = 32;
-    #       sound = {
-    #         enabled = true;
-    #       };
-    #       toast = {
-    #         delivery = "herdr";
-    #       };
-    #     };
-    #     theme = {
-    #       auto_switch = true;
-    #       dark_name = "terminal";
-    #       light_name = "terminal";
-    #       name = "terminal";
-    #     };
-    #   };
-    # };
     mise = {
       enable = true;
       package = inputs'.mise.packages.default;
