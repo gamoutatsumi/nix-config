@@ -175,7 +175,7 @@
       };
     };
     neovim-nightly-overlay = {
-      url = "github:nix-community/neovim-nightly-overlay/388662fb99d9c2328f15552f58fa7e515a82a79b";
+      url = "github:nix-community/neovim-nightly-overlay/6793fe5941eb7f1fd4638bdb437fa4132babb8d6";
     };
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
