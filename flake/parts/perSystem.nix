@@ -177,7 +177,7 @@
         };
       };
       checks = {
-        neovim = inputs'.neovim-nightly-overlay.packages.default;
+        inherit (upkgs) neovim;
       };
       # keep-sorted end
     };

@@ -13,6 +13,7 @@
     inputs.agenix.overlays.default
     inputs.deno-overlay.overlays.deno-overlay
     inputs.emacs-overlay.overlays.default
+    inputs.neovim-nightly-overlay.overlays.default
     inputs.nix-vscode-extensions.overlays.default
     inputs.vim-overlay.overlays.default
     # keep-sorted end
