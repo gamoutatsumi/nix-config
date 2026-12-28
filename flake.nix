@@ -176,14 +176,6 @@
     };
     neovim-nightly-overlay = {
       url = "github:nix-community/neovim-nightly-overlay";
-      inputs = {
-        flake-parts = {
-          follows = "flake-parts";
-        };
-        nixpkgs = {
-          follows = "nixpkgs-unstable";
-        };
-      };
     };
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
