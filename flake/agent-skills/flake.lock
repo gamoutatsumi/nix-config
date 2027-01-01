@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795905462,
-        "narHash": "sha256-oclABsy5ng/iVA4OHtdxQVVN2ooVNBniWINnybJDJd4=",
+        "lastModified": 1798834967,
+        "narHash": "sha256-/g3jb6xPOoU+oE6HDV1sHfVyLttkEdlLn3MPCEw3TEc=",
         "owner": "Kyure-A",
         "repo": "agent-skills-nix",
-        "rev": "6286dc27cb0dc3eb8eb3eea50d750efd54bdfc07",
+        "rev": "4da1f3cdb9ac0baffbd24d811c6ae9a717793832",
         "type": "github"
       },
       "original": {
@@ -54,11 +54,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798627441,
-        "narHash": "sha256-ZaB88LFhlg4gxD0r8PE9dGAxygc0KcbBe0xFvJL1V+I=",
-        "rev": "02a9f7a576edafdffba565cbfd9fabf5996e88f6",
+        "lastModified": 1798703951,
+        "narHash": "sha256-LXfWHZlcZZwWHk3D8wGRC2qWhPIe7OzYka7wgxqxnlU=",
+        "rev": "32495c760d5d963a175b0048d9447612acc3574f",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3996.02a9f7a576ed/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.4395.32495c760d5d/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",

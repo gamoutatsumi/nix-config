@@ -6,7 +6,7 @@
     "jsr:@david/dax@0.50": "0.50.3",
     "jsr:@david/path@~0.3.4": "0.3.5",
     "jsr:@david/shell@~0.7.4": "0.7.4",
-    "jsr:@david/which@0.8": "0.8.0",
+    "jsr:@david/which@0.8": "0.8.1",
     "jsr:@std/bytes@^1.0.6": "1.0.6",
     "jsr:@std/fmt@1": "1.0.10",
     "jsr:@std/internal@^1.0.14": "1.0.14",
@@ -46,8 +46,8 @@
         "jsr:@std/path@1"
       ]
     },
-    "@david/which@0.8.0": {
-      "integrity": "7095cce2671bcd0fb6c87a15e0b651f44d3fa876cf376bb45cf9322eaee7f3b2"
+    "@david/which@0.8.1": {
+      "integrity": "59e26f3d9702dc30aae349ffee59079ebf6576bcd409aa258e19d7017b4affbc"
     },
     "@std/bytes@1.0.6": {
       "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
