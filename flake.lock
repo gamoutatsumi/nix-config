@@ -10,11 +10,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798714852,
-        "narHash": "sha256-8MqaaoPjrxZ+J9v9dfBwoin67abHhj/Fgg+hdyHwds0=",
+        "lastModified": 1798777908,
+        "narHash": "sha256-ROOfqCUGyw+N3AaEi26YsNkjhM+r3Kyofiasp0AFYLQ=",
         "owner": "adroit-app",
         "repo": "Adroit",
-        "rev": "7160cc3950d2469530d59d6f1af44bc6ea5b1b66",
+        "rev": "494a6bc4ab2a53f5d4fed7eb2935878ab6c1b0f1",
         "type": "github"
       },
       "original": {
@@ -476,11 +476,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798756624,
-        "narHash": "sha256-1Uf6VxCknFOOCbXfu3ogyfqe6VQWgSpQFKVZ5ofPHkc=",
+        "lastModified": 1798822656,
+        "narHash": "sha256-44PSr8Ell6DVjb4VJfiTwA3nqzGru04YSN/W9NU006k=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "0aedf8d827f9ba63818630dcfea0bc53f08c3e08",
+        "rev": "d9fb7206587ee46a9341f7ba3aa96c3194da86aa",
         "type": "github"
       },
       "original": {
@@ -917,11 +917,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1798762010,
-        "narHash": "sha256-OQMgEUNJKPKnT+mIf0b8TitoZWgS8ltZ1/70o5jRW+c=",
+        "lastModified": 1798840148,
+        "narHash": "sha256-vRC2t+Bg9JycuppFTO3DqtgfBmtdxNljniE20EI+JY8=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "234617d48f0f1a19146fff5b8a5e9381b1c6839d",
+        "rev": "b749202ac991e2d78d764e75c983f5154a69d631",
         "type": "github"
       },
       "original": {
@@ -956,11 +956,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798758440,
-        "narHash": "sha256-9soKmhIZziaXWUjFgkLJtQktA48frhsdPkYPUXwOQVY=",
+        "lastModified": 1798826791,
+        "narHash": "sha256-AfMeKJ2lBV0abdMEX6sZLNPN58dTgMYRXygdszi0TgA=",
         "owner": "natsukium",
         "repo": "mcp-servers-nix",
-        "rev": "05cb050ca610b5f64f0afafbe460bbab097e2c0b",
+        "rev": "a16c7157881f4317fb0830d02a0dc2b82db021de",
         "type": "github"
       },
       "original": {
@@ -1120,11 +1120,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798696163,
-        "narHash": "sha256-TTdV4IwAt4lq9yNdW9gTdy5sL5ZnSg8hflCc/GTOlE0=",
+        "lastModified": 1798783508,
+        "narHash": "sha256-ymx984KLIXGo0Ie+4txrRsZyAovELG04e73PvRys/+A=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "145611b0b816a6bff1317716e2010e14a74e6fef",
+        "rev": "e2b5f2b50736ce48f7cb2a467871669709d2526e",
         "type": "github"
       },
       "original": {
@@ -1196,11 +1196,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1798585937,
-        "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
-        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+        "lastModified": 1798707818,
+        "narHash": "sha256-wDYkOXinAmxiP+XXK+yBhn0Yn+BRPeLc7QjO4YCl/7E=",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1156132.11059ad89cac/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -1639,11 +1639,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798695047,
-        "narHash": "sha256-ylvXrywQ5pB1IoZvJXyj3Nc9SizywfozPQtwNc0b/AE=",
+        "lastModified": 1798784140,
+        "narHash": "sha256-xSaRvWmQD7KGzhWXDUPckstffU5CGKP7IzQqw7L4zuI=",
         "owner": "kawarimidoll",
         "repo": "vim-overlay",
-        "rev": "7e32cb5e70b93b430d694d330e9688785e7002e8",
+        "rev": "08c1ac76b581d521c8057b1879ec2bfc1925ec60",
         "type": "github"
       },
       "original": {
@@ -1655,11 +1655,11 @@
     "vim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798716202,
-        "narHash": "sha256-q8rHd0U1G+qE09KMo4GX8faKyBSoZ1BvoEAQwAOmAko=",
+        "lastModified": 1798822143,
+        "narHash": "sha256-Y6rOev7zdy0TyOhtM7VyOchKfem2uxjvR2oBsPIbRoY=",
         "owner": "vim",
         "repo": "vim",
-        "rev": "ec5e63b5bf34027c4c0db3d3006d56c9734685d5",
+        "rev": "18a4c263e9607c331f6617046d6fbbed49901640",
         "type": "github"
       },
       "original": {
